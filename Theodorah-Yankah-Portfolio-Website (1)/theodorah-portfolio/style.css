@@ -94,3 +94,7 @@ footer{padding:18px 7%;gap:14px;flex-wrap:wrap}footer p{order:3;width:100%;margi
 .section-heading h2,.education-grid h2{font-size:40px}
 .timeline-content h3{font-size:20px}.contact-inner h2{font-size:45px}
 }
+.social-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px}
+.social-links a{font-size:10px;font-weight:600;color:#fff}
+.social-links a:hover{text-decoration:underline;color:#f5dfe7}
+@media(max-width:800px){.social-links{gap:14px 20px}}
